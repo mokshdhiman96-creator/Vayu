@@ -1,1 +1,11 @@
+# Components for Transmitter
+1.ESP32 S3
+2.LCD I2C display 
+3.Joystick
+4.0.96 Oled
 
+ 
+# Components for Receiver
+1.ESP32 S3
+2.MPU6050 gyrometer and accelerometer
+3.Camera module(optional)
